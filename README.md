@@ -13,7 +13,7 @@ Exploratory and statistical analysis of 1,000 supermarket transactions
 - Differences across branch, product, payment, customer type and gender are not statistically significant (p > 0.1), so findings are observed patterns.
 
 ## Files
-- `sales-insight-analysis.ipynb` - full analysis with insights and recommendations
+- `Sales Insight Data Analysis.ipynb` - full analysis with insights and recommendations
 - `Sales_Insight_Data_Analysis_Synopsis.docx` - project synopsis
 - `supermarket_sales - Sheet1.csv` - dataset (source: Kaggle)
 
